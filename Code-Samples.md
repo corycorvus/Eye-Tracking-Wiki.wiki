@@ -39,5 +39,9 @@ _Note: SetEyeParameter filtering only works on gaze rays._
 
 EyeData_v2 has "expression_data", which supports more facial expression blendshapes.
 
+### Convergence Distance
+
+_Note: "convergence_distance_mm" is currently not implemented._
+
 
 
