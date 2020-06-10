@@ -1,4 +1,17 @@
 # FAQ
+- [FAQ](#faq)
+    - [Download Links](#download-links)
+    - [How do I calibrate the eye tracking?](#how-do-i-calibrate-the-eye-tracking)
+    - [Do I need to calibrate eye tracking for different users?](#do-i-need-to-calibrate-eye-tracking-for-different-users)
+    - [Can calibration be done during app while framework is running?](#can-calibration-be-done-during-app-while-framework-is-running)
+    - [What drivers are required for SRanipal eye tracking?](#what-drivers-are-required-for-sranipal-eye-tracking)
+    - [When starting a SRanipal program Windows UAC prompts for permission?](#when-starting-a-sranipal-program-windows-uac-prompts-for-permission)
+    - [How do I update the SRanipal runtime?](#how-do-i-update-the-sranipal-runtime)
+    - [How do I update the Vive Pro Eye Firmware?](#how-do-i-update-the-vive-pro-eye-firmware)
+    - [Eye Camera Version N/A Issue?](#eye-camera-version-na-issue)
+    - [Eye Tracking is not working?](#eye-tracking-is-not-working)
+    - [Eye Calibration Initialization Error and OpenCL Error?](#eye-calibration-initialization-error-and-opencl-error)
+
 
 ### Download Links
 
