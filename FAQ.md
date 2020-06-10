@@ -133,7 +133,7 @@ The only differences are with "expression_data", which supports more facial expr
 
 ### What is SetEyeParameter?
 
-Currently it is used to set the filtering level. You can adjust the variable to effect the cutoff slope in the filter.
+Currently it is used to set the filtering level with "sensitive_factor". You can adjust the variable to effect the cutoff slope in the filter.
 
 The default value is 0.007 and you can multiply or divide the variable by 10 until you notice the effect on the gaze data.
 
