@@ -1,3 +1,13 @@
+  - [Usage](#usage)
+    - [VIVE Pro Eye Setup](#vive-pro-eye-setup)
+    - [SR_Runtime Download](#sr_runtime-download)
+    - [SDK Download](#sdk-download)
+    - [Calibration](#calibration)
+    - [Guides](#guides)
+
+
+## Usage
+
 
 ### VIVE Pro Eye Setup
 
@@ -16,7 +26,6 @@
 
 Note: Register account, agree to license, download.
 
-## Setup
 
 ### Calibration
 
@@ -30,7 +39,7 @@ Note: Register account, agree to license, download.
 
 
 
-## Guides
+### Guides
 
 [VIVE XR Webinar: Eye Tracking Integration + Foveated Rendering](https://attendee.gotowebinar.com/register/3864979489729227788)
 
