@@ -1,4 +1,15 @@
 
+### VIVE Pro Eye Setup
+
+[Setup](https://www.vive.com/us/support/vive-pro-eye/category_howto/installing-eye-tracking-software.html)
+
+
+
+### SR_Runtime Download
+
+[Download](https://dl.vive.com/SRSDK/runtime/VIVE_SRanipalInstaller.msi)
+
+
 ### SDK Download
 
 [SDK Download](https://developer.vive.com/resources/knowledgebase/vive-sranipal-sdk/)
