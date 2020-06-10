@@ -1,9 +1,13 @@
-## Applications
+## Games
 * L.A. Noire
 * PokerStars VR
-* Neos VR
-* VirtualCast
 * Home Run Derby VR
+
+## Social
+* Neos VR
+* VIVE Sync
+
+## Applications
 * Ovation
 * BMW M Virtual Experience
-* VIVE Sync
+* VirtualCast
