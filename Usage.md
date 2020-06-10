@@ -8,3 +8,13 @@ Note: Register account, agree to license, download.
 ## Setup
 
 ## Calibration
+
+
+
+## Guides
+
+[VIVE XR Webinar: Eye Tracking Integration + Foveated Rendering](https://attendee.gotowebinar.com/register/3864979489729227788)
+
+[Webinar | Intro to the HTC VIVE Eye Tracking SDK](https://www.youtube.com/watch?v=wDRAKcKz9rk)
+
+[GDC 2019 - The Future of XR Development: SRWorks SDK + SRanipal SDK](https://www.youtube.com/watch?v=lpXdHjzbauU)
