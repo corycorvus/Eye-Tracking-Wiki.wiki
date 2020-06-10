@@ -1,4 +1,4 @@
-  - [Usage](#usage)
+  - [Get Started](#get-started)
     - [VIVE Pro Eye Setup](#vive-pro-eye-setup)
     - [SR_Runtime Download](#sr_runtime-download)
     - [SDK Download](#sdk-download)
@@ -6,7 +6,7 @@
     - [Guides](#guides)
 
 
-## Usage
+## Get Started
 
 
 ### VIVE Pro Eye Setup
