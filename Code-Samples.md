@@ -34,3 +34,10 @@ The default value is 0.007 and you can multiply or divide the variable by 10 unt
 _Note: SetEyeParameter filtering only works on gaze rays._
 
 
+
+### EyeData_v2
+
+EyeData_v2 has "expression_data", which supports more facial expression blendshapes.
+
+
+
