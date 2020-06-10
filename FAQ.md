@@ -135,6 +135,8 @@ The only differences are with "expression_data", which supports more facial expr
 
 Currently it is used to set the filtering level with "sensitive_factor". You can adjust the variable to effect the cutoff slope in the filter.
 
+There is an filter added to the gaze vector to prevent from gaze tremble, ex. when look at far distance in some use cases.
+
 The default value is 0.007 and you can multiply or divide the variable by 10 until you notice the effect on the gaze data.
 
 _Note: SetEyeParameter filtering only works on gaze rays._
