@@ -16,3 +16,8 @@
 int result = ViveSR.anipal.Eye.SRanipal_Eye_API.LaunchEyeCalibration(System.IntPtr.Zero); // Ptr not implemented so using Zero
 ```
 
+
+### Focus
+
+_Note: Focus() wraps the unity API Physic.Raycast()_
+
