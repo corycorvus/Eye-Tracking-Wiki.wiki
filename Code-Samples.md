@@ -2,6 +2,7 @@
 # Code Samples
 
 ## Snippets
+* main functions
 * get data 120hz
 * log data
 * heat maps
