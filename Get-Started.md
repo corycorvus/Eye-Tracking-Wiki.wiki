@@ -63,6 +63,7 @@ www.tobiipro.com/vr
 
 [Realistic virtual vision with Dynamic Foveated Rendering](https://blog.tobii.com/realistic-virtual-vision-with-dynamic-foveated-rendering-135cbee59ee7)
 
+[Timing Guide for Tobii Eye Trackers and Eye Tracking Software](https://www.tobiipro.com/siteassets/tobii-pro/learn-and-support/design/eye-tracker-timing-performance/tobii-eye-tracking-timing.pdf?v=1.0)
 
 
 ### Calibration
