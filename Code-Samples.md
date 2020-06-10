@@ -21,3 +21,16 @@ int result = ViveSR.anipal.Eye.SRanipal_Eye_API.LaunchEyeCalibration(System.IntP
 
 _Note: Focus() wraps the unity API Physic.Raycast()_
 
+### Filtering
+
+Filtering is added to prevent gaze tremble (ex. when looking at distant objects). Use SetEyeParameter to set the filtering level with "sensitive_factor". You can adjust the variable to effect the cutoff slope in the filter.
+
+1 is raw gaze vector without adding a filter post-processing for gaze tremble.
+
+0 is post processed with strongest filter to remove gaze tremble.`
+
+The default value is 0.007 and you can multiply or divide the variable by 10 until you notice the effect on the gaze data.
+
+_Note: SetEyeParameter filtering only works on gaze rays._
+
+
