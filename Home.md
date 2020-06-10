@@ -9,7 +9,7 @@
 - [ ] _write and test animation recording guide_
 - [ ] _upload sample project_
 - [ ] _add to troubleshooting_
-
+- [ ] _add toc_
 
 
 
