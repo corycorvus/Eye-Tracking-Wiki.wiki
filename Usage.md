@@ -7,7 +7,15 @@ Note: Register account, agree to license, download.
 
 ## Setup
 
-## Calibration
+### Calibration
+
+* Start SteamVR
+* Start SR_Runtime
+* Dashboard or Manual
+* .1 position
+* .2 ipd
+* .3 dots
+* .4 confirm
 
 
 
