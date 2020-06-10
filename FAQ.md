@@ -120,4 +120,18 @@ Please see the troubleshooting guide here:
 [Troubleshooting Guide](https://forum.vive.com/forums/topic/6482-vive-pro-eye-calibration-initialization-error-troubleshooting/)
 
  
-## SDK FAQ
+## Eye Tracking SDK FAQ
+
+### What is the difference between EyeData and EyeData_v2?
+
+The only differences are with "expression_data", which supports more facial expression blendshapes.
+
+### What is SetEyeParameter?
+
+Currently it is used to set the filtering level. You can adjust the variable to effect the cutoff slope in the filter.
+
+The default value is 0.007 and you can multiply or divide the variable by 10 until you notice the effect on the gaze data.
+
+_Note: SetEyeParameter filtering only works on gaze rays._
+
+
