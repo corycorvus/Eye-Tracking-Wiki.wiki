@@ -1,7 +1,10 @@
   - [Get Started](#get-started)
     - [VIVE Pro Eye Setup](#vive-pro-eye-setup)
+    - [Hardware Support](#hardware-support)
+    - [Requirements](#requirements)
     - [SR_Runtime Download](#sr_runtime-download)
-    - [SDK Download](#sdk-download)
+    - [VIVE Eye Tracking SDK (SRanipal)](#vive-eye-tracking-sdk-sranipal)
+    - [Tobii SDK](#tobii-sdk)
     - [Calibration](#calibration)
     - [Guides](#guides)
 
@@ -16,7 +19,7 @@
 
 
 
-## Hardware Support
+### Hardware Support
 * VIVE Pro Eye
 * VIVE Cosmos + 7invensun Droolon
 * VIVE Focus + 7invensun Droolon
@@ -40,11 +43,24 @@
 [Download](https://dl.vive.com/SRSDK/runtime/VIVE_SRanipalInstaller.msi)
 
 
-### SDK Download
 
-[SDK Download](https://developer.vive.com/resources/knowledgebase/vive-sranipal-sdk/)
+### VIVE Eye Tracking SDK (SRanipal)
+
+[Download Runtime + SDK + Documentation](https://developer.vive.com/resources/knowledgebase/vive-sranipal-sdk/)
 
 Note: Register account, agree to license, download.
+
+
+[Forum](https://forum.vive.com/forum/78-vive-eye-tracking-sdk/)
+
+
+
+### Tobii SDK
+
+www.tobiipro.com/vr
+
+[Realistic virtual vision with Dynamic Foveated Rendering](https://blog.tobii.com/realistic-virtual-vision-with-dynamic-foveated-rendering-135cbee59ee7)
+
 
 
 ### Calibration
