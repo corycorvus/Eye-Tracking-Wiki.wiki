@@ -15,6 +15,26 @@
 
 
 
+
+## Hardware Support
+* VIVE Pro Eye
+* VIVE Cosmos + 7invensun Droolon
+* VIVE Focus + 7invensun Droolon
+
+[VIVE Pro Eye](https://www.vive.com/us/product/vive-pro-eye/)
+
+[VIVE Pro Eye (Enterprise)](https://enterprise.vive.com/us/product/vive-pro-eye-office/)
+
+[7invensun Droolon F1 accessory](https://www.7invensun.com/droolonf1xqy)
+
+[FAQ](https://developer.vive.com/us/support/sdk/category_howto/vive-eye-tracking.html)
+
+
+### Requirements
+* SRanipal: NVIDIA 430.39 (April 2019) or later
+
+
+
 ### SR_Runtime Download
 
 [Download](https://dl.vive.com/SRSDK/runtime/VIVE_SRanipalInstaller.msi)
