@@ -6,6 +6,7 @@
 
 ## Snippets
 * main functions
+* IsViveProEye()
 * get data 120hz
 * log data
 * heat maps
