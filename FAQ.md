@@ -1,4 +1,4 @@
-- [Setup FAQ](#setup-faq)
+  - [Setup FAQ](#setup-faq)
     - [Download Links](#download-links)
     - [How do I calibrate the eye tracking?](#how-do-i-calibrate-the-eye-tracking)
     - [Do I need to calibrate eye tracking for different users?](#do-i-need-to-calibrate-eye-tracking-for-different-users)
@@ -10,6 +10,11 @@
     - [Eye Camera Version N/A Issue?](#eye-camera-version-na-issue)
     - [Eye Tracking is not working?](#eye-tracking-is-not-working)
     - [Eye Calibration Initialization Error and OpenCL Error?](#eye-calibration-initialization-error-and-opencl-error)
+  - [Eye Tracking SDK FAQ](#eye-tracking-sdk-faq)
+    - [What is the difference between EyeData and EyeData_v2?](#what-is-the-difference-between-eyedata-and-eyedata_v2)
+    - [What is SetEyeParameter?](#what-is-seteyeparameter)
+
+
 
 ## Setup FAQ
 
