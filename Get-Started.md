@@ -31,7 +31,7 @@
 
 [7invensun Droolon F1 accessory](https://www.7invensun.com/droolonf1xqy)
 
-[FAQ](https://developer.vive.com/us/support/sdk/category_howto/vive-eye-tracking.html)
+[Official Developer FAQ](https://developer.vive.com/us/support/sdk/category_howto/vive-eye-tracking.html)
 
 
 ### Requirements
