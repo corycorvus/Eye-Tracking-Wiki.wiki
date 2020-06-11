@@ -1,3 +1,6 @@
+![Pro Eye HMD](https://user-images.githubusercontent.com/3579516/84331730-ddc22900-ab3f-11ea-8ac8-04eeb09d56c0.png)
+
+
   - [Get Started](#get-started)
     - [VIVE Pro Eye Setup](#vive-pro-eye-setup)
     - [Hardware Support](#hardware-support)
