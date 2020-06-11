@@ -39,9 +39,9 @@
 
 
 
-### SR_Runtime Download
+### Runtime Installer
 
-[Download](https://dl.vive.com/SRSDK/runtime/VIVE_SRanipalInstaller.msi)
+[SR_Runtime Download](https://dl.vive.com/SRSDK/runtime/VIVE_SRanipalInstaller.msi)
 
 
 
