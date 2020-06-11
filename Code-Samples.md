@@ -13,7 +13,32 @@
 
 ### Calibration
 ```csharp
-int result = ViveSR.anipal.Eye.SRanipal_Eye_API.LaunchEyeCalibration(System.IntPtr.Zero); // Ptr not implemented so using Zero
+int calibrationResult= ViveSR.anipal.Eye.SRanipal_Eye_API.LaunchEyeCalibration(System.IntPtr.Zero); // Ptr not implemented so using Zero
+```
+
+### Needs Calibration Check
+```csharp
+bool needsCalibration = false;
+ViveSR.anipal.Eye.SRanipal_Eye_API.IsUserNeedCalibration(ref needsCalibration);
+```
+
+### Is Pro Eye Check
+```csharp
+bool isProEye = ViveSR.anipal.Eye.SRanipal_Eye_API.IsViveProEye();
+```
+
+### Set Filtering
+```csharp
+void SetFiltering(double filteringLevel) 
+{
+    EyeParameter parameter = new EyeParameter
+    {
+        gaze_ray_parameter = new GazeRayParameter(),
+    };
+
+    parameter.gaze_ray_parameter.sensitive_factor = filteringLevel;
+    Error error = SRanipal_Eye_API.SetEyeParameter(parameter);
+}
 ```
 
 
