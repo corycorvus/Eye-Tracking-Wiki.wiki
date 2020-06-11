@@ -1,4 +1,7 @@
+The lip tracker devkit also works with the VIVE Eye Tracking SDK (SRanipal).
+
 Note: Lip Tracking developer kit is not available for purchase.
+
 
 ![lip tracker](https://user-images.githubusercontent.com/3579516/84331816-25e14b80-ab40-11ea-962b-3081727c157e.jpeg)
 
