@@ -10,7 +10,7 @@
 - [ ] _upload sample project_
 - [ ] _add to troubleshooting_
 - [ ] _add toc_
-- [ ] _~~add readme~~_
+- [x] _add readme_
 
 
 
