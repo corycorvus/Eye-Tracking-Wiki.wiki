@@ -1,5 +1,6 @@
 
 
+![FoveatedVizGIF_HQ_short](https://user-images.githubusercontent.com/3579516/84331535-48269980-ab3f-11ea-9ff5-f7ceb02940f4.gif)
 
 
 ## Foveated Rendering
