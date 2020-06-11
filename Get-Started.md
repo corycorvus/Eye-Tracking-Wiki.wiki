@@ -24,8 +24,8 @@
 
 ### Hardware Support
 * VIVE Pro Eye
-* VIVE Cosmos + 7invensun Droolon
-* VIVE Focus + 7invensun Droolon
+* 7invensun Droolon + VIVE Pro or Cosmos or Focus+
+
 
 [VIVE Pro Eye](https://enterprise.vive.com/us/product/vive-pro-eye-office/)
 
