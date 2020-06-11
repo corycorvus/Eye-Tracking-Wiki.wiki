@@ -14,6 +14,12 @@
 
 [Getting Started with VRS & Foveated Rendering using HTC Vive Pro Eye & Unreal Engine](https://forum.vive.com/topic/7434-getting-started-with-vrs-foveated-rendering-using-htc-vive-pro-eye-unreal-engine/)
 
+### NVIDIA VRS
+
+[NVIDIA Variable Rate Shading](https://developer.nvidia.com/vrworks/graphics/variablerateshading)
+
+[NVIDIA Foveated Rendering](https://devblogs.nvidia.com/vrs-wrapper/)
+
 ### Unity Integration
 
 
