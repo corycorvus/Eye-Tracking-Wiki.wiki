@@ -5,6 +5,13 @@
 
 ## Foveated Rendering
 
+### Intro
+
+**What is foveated rendering?**
+
+![AcuityHumanEye_with_labels_blindspot_NEW-1](https://user-images.githubusercontent.com/3579516/84331601-7ad09200-ab3f-11ea-84ed-f31400990618.png)
+
+
 ### Links
 
 [Asset Store](https://assetstore.unity.com/packages/tools/particles-effects/vive-foveated-rendering-145635)
