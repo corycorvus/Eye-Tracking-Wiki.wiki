@@ -12,6 +12,8 @@
 
 [Unity Asset Store](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/digital-lens-for-vr-162093)
 
+[VIDEO Eugene Panich (Almalence): Digital Lens to boost optical performance of XR HMDs](https://www.youtube.com/watch?v=wcTgE3p2bBo)
+
 **Features:**
 * Complete removal of lateral chromatic aberrations, across the entire FoV, at all gaze directions.
 * Correction of longitudinal chromatic aberrations, lens blur and higher order aberrations.
