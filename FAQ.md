@@ -143,16 +143,26 @@ The only differences are with "expression_data", which supports more facial expr
 
 See [filtering](https://github.com/corycorvus/Eye-Tracking-Wiki/wiki/Code-Samples#filtering)
 
-
 ## Eye Tracking Runtime FAQ
 
 ###  Disable Eye Tracking (SRanipal runtime) auto updates
 
 - Navigate to "SR_Config" folder
-  %userprofile%\AppData\LocalLow\HTC Corporation\SR_Config
-- Open "SRanipalConfig.ini" with a text editor
-- Change Auto Update value from 1 to 0
-  **EanbleRuntimeAutoUpdate=0**
-  **EanbleFirmwareAutoUpdate=0**
-- Save Changes
 
+  
+
+  `%userprofile%\AppData\LocalLow\HTC Corporation\SR_Config`
+
+- Open "SRanipalConfig.ini" with a text editor
+
+- Change Auto Update value from 1 to 0
+
+  
+
+  `EanbleRuntimeAutoUpdate=0`
+
+  
+
+  `EanbleFirmwareAutoUpdate=0`
+
+- Save Changes
