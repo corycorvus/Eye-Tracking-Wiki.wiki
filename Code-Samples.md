@@ -88,6 +88,11 @@ SRanipal_Eye_Framework.Instance.EnableEyeVersion        // framework version
 SRanipal_Eye_Framework.Instance.StartFramework();       // start framework
 SRanipal_Eye_Framework.Instance.StopFramework();        // stop framework
 SRanipal_Eye_Framework.Status                           // framework status
+
+    Vector2 vector2;
+    float eyeOpenLeft;
+    SRanipal_Eye.GetPupilPosition(EyeIndex.LEFT, out vector2);
+    SRanipal_Eye.GetEyeOpenness(EyeIndex.LEFT, out eyeOpenLeft);
 ```
 
 
