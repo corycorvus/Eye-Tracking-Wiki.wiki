@@ -1,0 +1,3 @@
+120hz
+
+Tracking Validity
