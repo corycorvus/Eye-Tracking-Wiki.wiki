@@ -130,7 +130,7 @@ If you are having further issues with the eye tracking please reach out to your 
 
 Please see the troubleshooting guide here:
 
-[Troubleshooting Guide](https://forum.vive.com/forums/topic/6482-vive-pro-eye-calibration-initialization-error-troubleshooting/)
+[Troubleshooting Guide](https://github.com/corycorvus/Eye-Tracking-Wiki/wiki/Troubleshooting)
 
 
 ## Eye Tracking SDK FAQ
