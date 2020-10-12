@@ -68,4 +68,26 @@ EyeData_v2 has "expression_data", which supports more facial expression blendsha
 _Note: "convergence_distance_mm" is currently not implemented._
 
 
+### Main SDK Functions
+
+```c
+//via verboseData    
+    pupil_diameter_mm                       // pupil diameter in millimeters (~2.5)
+    pupil_position_in_sensor_area           // pupil position relative to lenses (0.5,0.5 is center)
+    eye_openness                            // eye openness (0 closed, 1 open)
+    gaze_origin_mm                          // millimeter position of cornea center relative to each lens center (~ 30,-1,-25/-30,1,-25)
+    gaze_direction_normalized               // gaze direction vector
+    convergence_distance_mm                 // currently not implemented
+
+SRanipal_Eye.Focus                                      // check current object collider in focus
+GetValidity                                             // data validity bitmask
+SRanipal_Eye.LaunchEyeCalibration();                    // eye calibration
+SetEyeParameter / GetEyeParameter                       // filtering level
+
+SRanipal_Eye_Framework.Instance.EnableEyeVersion        // framework version
+SRanipal_Eye_Framework.Instance.StartFramework();       // start framework
+SRanipal_Eye_Framework.Instance.StopFramework();        // stop framework
+SRanipal_Eye_Framework.Status                           // framework status
+```
+
 
