@@ -31,3 +31,5 @@
 ### Unity Integration
 
 
+### NOTE
+* Unreal Foveated Rendering Plugin supports UE4.23 & UE4.24. Later versions (UE4.25+) will require custom integration.
